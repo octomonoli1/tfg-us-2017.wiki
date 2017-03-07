@@ -1,0 +1,1 @@
+https://es.slideshare.net/CLEFormacion/seminario-liferay-61-sobre-gestion-avanzada-de-portales-y-tecnologias-java-empresariales-cleformacion
